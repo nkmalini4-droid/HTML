@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Page Task</title>
+        <style>
+            .grp1{
+                background-color: lightcoral;
+                color: white;
+                /* padding: 2px; */
+                font-style: bold;
+                padding-left: 10px;
+            }
+
+            /* table{
+                background-color: lightcoral;
+                color: white;
+            } */
+
+            table,tr,th,td{
+                border: 2px solid black;
+                border-style: groove;
+            }
+            
+            .grp1 {
+                background-color:lightcoral;
+                color: white;
+                margin: 0%;
+                margin-bottom: 0%;
+                /* padding: 5px 15px; */
+                width: 250px;
+            }
+            .gr{
+                color: green;
+            }
+            .y{
+                color: rgb(243, 247, 12);
+                
+            }
+            .y1{
+                background-color: white;
+                color: rgb(250, 250, 3);
+
+            }
+            .r{
+                color: red;
+            }
+        </style>
+    </head>
+
+<body>
+    <!-- <p><h1 style="color: lightcoral;">Girl Develop It</h1>
+        <blockquote><h3 style="color: lightcoral;"><i>don't be shy. develop it</i></h3></blockquote>
+    </p>
+    <h1 class="grp1">Girl Develop It</h1>
+    <h3 class="grp1"><blockquote><i>don't be shy. develop it</i></blockquote></h3>
+    
+    <h1 class="heading">Girl Develop It</h1>
+
+    <h3 class="subheading">
+        <i>don't be shy. develop it</i>
+    </h3>
+
+    <p class="grp1" style="font-size: xx-large;">Girl Develop It <br>don't be shy. develop it</p>
+    <p class="grp1" style="font-size: x-large;">don't be shy. develop it</p> -->
+
+
+    <!-- group multiple HTML elements together -->
+    <div class="grp1">
+        <h1>Girl Develop It</h1>
+        <!-- <p><blockquote><i>don't be shy. develop it</i></blockquote></p> -->
+         <div style="margin-left: 90px;">
+            <p>don't be shy. develop it</p>
+         </div>
+    </div>
+
+    <h2 class="gr">About</h2>
+    <!-- <p>
+        It can be intimidating for women to learn and ask questions when they are in an
+        <p class="y"><b>extreme minority</b></p>.While open and welcoming, today's budding developer <br>
+        community is up to <p class="'y"><b>91% male</b></p>.If we can empower more females <br>
+        with the confidence in their technological capabilities
+        <p class="y"><b><i>we can begin to change this landscape.</i></b></p>
+    </p> -->
+
+    <p>
+        It can be intimidating for women to learn and ask questions when they are in an <br>
+        <mark class="y1"><b>extreme minority</b></mark>. While open and welcoming, today’s budding developer <br>
+        community is up to <mark class="y1"><b>91% male</b></mark>. If we can empower more females with <br>
+        the confidence in their technological capabilities 
+        <mark class="y1"><b><i>we can begin to change this landscape</i></b></mark>.
+    </p>
+
+    <h2 class="gr">Our Locations</h2>
+    <ul>
+        <li>USA
+            <ul type="circle">
+                <li><a href="">New York</a></li>
+                <li><a href="">New York</a></li>
+                <li><a href="">Austin</a></li>
+                <li><a href="">Philly</a></li>
+            </ul>
+        </li>
+        <li>World
+            <ul type="circle">
+                <li><a href="">Ottawa</a></li>
+                <li><a href="">Sydney</a></li>
+            </ul>
+        </li>
+    </ul>
+
+    <h2 class="gr">Upcoming Classes</h2>
+    <table>
+        <tr>
+            <th>Location</th>
+            <th>Topic</th>
+        </tr>
+        <tr>
+            <td style="color: blue;">New York</td>
+            <td style="color: purple;">JavaScript & jQuery</td>
+        </tr>
+        <tr>
+            <td style="color: blue;">San Francisco</td>
+            <td style="color: purple;">HTML & CSS</td>
+        </tr>
+    </table>
+
+    <h2 class="gr">Sign Up!</h2>
+    <label for="uname" class="r">Name:</label>
+    <input type="text" name="uname" id="uname">
+    <br>
+    <label for="mail" class="r">Email:</label>
+    <input type="email" name="mail" id="mail">
+    <br>
+    <label for="" class="r">Location</label>
+    <select name="" id="">
+        <option value="">San Francisco</option>
+        <option value="New York"></option>
+    </select>
+    <br>
+    <fieldset>
+        <legend class="r">Gender:</legend>
+        <p class="r">
+            Female <input type="radio" name="" id="" class="r">
+            Male <input type="radio" name="" id="">
+        </p>
+        
+    </fieldset>
+    <br>
+    <label for="ex" class="r">Experience:</label>
+    <br>
+    <textarea name="ex" id="ex"></textarea>
+    <br>
+    <button type="submit">Sign Up</button>
+
+    <p><a href="">Twitter</a> | <a href="">Facebook</a> | <a href="">Flicker</a> </p>
+
+</body>
+</html>
